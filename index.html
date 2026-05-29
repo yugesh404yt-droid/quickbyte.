@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickByte</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <h1 class="logo">QuickByte</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Categories</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="cart">
+🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+  </header>
+
+  <section class="hero">
+    <div class="categories">
+<button onclick="showCategory('all')">All</button>
+<button onclick="showCategory('drink')">Drinks</button>
+<button onclick="showCategory('snack')">Snacks</button>
+<button onclick="showCategory('dairy')">Dairy</button>
+</div>
+
+    <h2>Groceries Delivered in Minutes</h2>
+
+    <p>
+      Snacks, drinks, groceries and more delivered instantly.
+    </p>
+
+    <input type="text" placeholder="Search products..." id="searchBar">
+
+  </section>
+  <section class="categories">
+
+  <div class="category">🍟 Snacks</div>
+
+  <div class="category">🥤 Drinks</div>
+
+  <div class="category">🍦 Ice Cream</div>
+
+  <div class="category">🍔 Fast Food</div>
+
+  <div class="category">🥛 Dairy</div>
+
+</section>
+
+  <section class="products">
+<div class="card drink">
+<img src="coke.png">
+<h3>Coca Cola</h3>
+<p>₹40</p>
+<button>Add</button>
+</div>
+
+<div class="card drink">
+<img src="sprite.png">
+<h3>Sprite</h3>
+<p>₹38</p>
+<button>Add</button>
+</div>
+
+<div class="card drink">
+<img src="7up.png">
+<h3>7UP</h3>
+<p>₹35</p>
+<button>Add</button>
+</div>
+
+<div class="card drink">
+<img src="pepsi.png">
+<h3>Pepsi</h3>
+<p>₹42</p>
+<button>Add</button>
+</div>
+
+<div class="card drink">
+<img src="fanta.png">
+<h3>Orange Juice</h3>
+<p>₹60</p>
+<button>Add</button>
+</div>
+
+<div class="card drink">
+<img src="mango.png">
+<h3>Mango Juice</h3>
+<p>₹70</p>
+<button>Add</button>
+</div>
+
+<div class="card drink">
+<img src="redbull.png">
+<h3>Red Bull</h3>
+<p>₹130</p>
+<button>Add</button>
+</div>
+
+<div class="card snack">
+<img src="lays.png">
+<h3>Lay's Chips</h3>
+<p>₹20</p>
+<button>Add</button>
+</div>
+
+<div class="card snack">
+<img src="popcorn.png">
+<h3>Popcorn</h3>
+<p>₹80</p>
+<button>Add</button>
+</div>
+
+<div class="card snack">
+<img src="cookies.png">
+<h3>Cookies</h3>
+<p>₹50</p>
+<button>Add</button>
+</div>
+
+<div class="card snack">
+<img src="french fries.png">
+<h3>French Fries</h3>
+<p>₹99</p>
+<button>Add</button>
+</div>
+
+<div class="card snack">
+<img src="nachos.png">
+<h3>Nachos</h3>
+<p>₹75</p>
+<button>Add</button>
+</div>
+
+<div class="card snack">
+<img src="pizza.png">
+<h3>Pizza Slice</h3>
+<p>₹120</p>
+<button>Add</button>
+</div>
+
+<div class="card icecream">
+<img src="chocalate icecream.png">
+<h3>Chocolate Ice Cream</h3>
+<p>₹120</p>
+<button>Add</button>
+</div>
+
+<div class="card icecream">
+<img src="vanilla.png">
+<h3>Vanilla Cone</h3>
+<p>₹90</p>
+<button>Add</button>
+</div>
+
+<div class="card icecream">
+<img src="straw.png">
+<h3>Strawberry Ice Cream</h3>
+<p>₹110</p>
+<button>Add</button>
+</div>
+
+<div class="card dairy">
+<img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?q=80&w=800">
+<h3>Milk</h3>
+<p>₹35</p>
+<button>Add</button>
+</div>
+
+<div class="card dairy">
+<img src="cheese.png">
+<h3>Cheese</h3>
+<p>₹140</p>
+<button>Add</button>
+</div>
+
+<div class="card dairy">
+<img src="butter.png">
+<h3>Butter</h3>
+<p>₹60</p>
+<button>Add</button>
+</div>
+
+<div class="card dairy">
+<img src="yogurt.png">
+<h3>Yogurt</h3>
+<p>₹50</p>
+<button>Add</button>
+</div>
+  </section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
